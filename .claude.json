@@ -1,0 +1,5 @@
+{
+  "hooks": {
+    "user-prompt-submit": "if [[ \"$USER_MESSAGE\" == *\"/make_sql\"* ]]; then echo \"🚀 SQL自動生成ワークフロー開始\"; echo \"📊 要件定義書: $(find .claude/skills/grasp_document -name '*.csv' 2>/dev/null | wc -l | tr -d ' ')件\"; echo \"📁 既存SQLファイル: $(find .claude/skills/query-storing -name '*.sql' 2>/dev/null | wc -l | tr -d ' ')件\"; fi"
+  }
+}

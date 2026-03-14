@@ -1,0 +1,10 @@
+*.config
+.claude/skills/query-builder/SKILL.md
+.claude/skills/query-builder/lake/
+.claude/skills/query-builder/mart/
+.claude/skills/query-builder/report/
+.claude/skills/query-storing/lake/
+.claude/skills/query-storing/mart/
+.claude/skills/query-storing/report/
+.claude/skills/query-storing/SKILL.md
+.claude/skills/grasp_document/*.csv
